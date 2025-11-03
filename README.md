@@ -11,6 +11,8 @@
 #### Generate pdf tables with javascript (PDFKIT plugin)
 Helps to draw informations in simple tables using pdfkit. #server-side.
 
+## rodgtello Fork
+Forked to solve issue with new page generation, mixing fix from simon-ezacae and fellmann
 
 ## Examples
 
